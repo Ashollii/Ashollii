@@ -50,7 +50,7 @@ Tests your internet, DNS and the apps that won't open, then tells you plainly wh
 <div align="center">
 
 <!-- HARVEST:START -->
-🌾 **SubHarvest pulse** — **339** configs & **657** proxies ready to use · last harvest: 2026-12-01 14:21 (Tehran)
+🌾 **SubHarvest pulse** — **325** configs & **634** proxies ready to use · last harvest: 2026-12-02 12:27 (Tehran)
 <!-- HARVEST:END -->
 
 </div>
@@ -72,12 +72,12 @@ Tests your internet, DNS and the apps that won't open, then tells you plainly wh
 <!-- RATES:START -->
 | | Rate (Toman) |
 |---|---|
-| 💵 US Dollar | 295,021 |
-| 💶 Euro | 321,870 |
-| ✨ Gold 18k (per gram) | 25,809,600 |
-| 🪙 Emami Coin | 261,415,000 |
+| 💵 US Dollar | 295,000 |
+| 💶 Euro | 324,360 |
+| ✨ Gold 18k (per gram) | 26,350,500 |
+| 🪙 Emami Coin | 265,530,000 |
 
-<sub>⏰ Last update: 2026-12-02 08:02:40 (Tehran) · Source: [Nerkh](https://github.com/Ashollii/Nerkh)</sub>
+<sub>⏰ Last update: 2026-12-03 08:32:47 (Tehran) · Source: [Nerkh](https://github.com/Ashollii/Nerkh)</sub>
 <!-- RATES:END -->
 
 </details>
